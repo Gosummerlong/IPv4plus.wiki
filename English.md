@@ -509,15 +509,7 @@ Assign IPv4+ Address by Geography
     IPv4+ did not change any rules of the IPv4.
     Each IPv4+ network user will have their personal IP addresses.
 
-Author's Address
-
-    ZiQiang  Tang
-    No.115, JiansheBei Road, Huadu District,
-    Guangzhou City, Guangdong Province,
-    China
-
-    3GOMAN Network Research Lab
 
     Phone: +86 13422076871
     Email: workhayabasa@gmail.com
-    URI: https://github.com/Gosummerlong/
+  
